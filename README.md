@@ -1,16 +1,20 @@
-## Hi there 👋
+#  Bonjour, je suis EMNA BELHOUCHET
 
-<!--
-**belhouchet-emna/belhouchet-emna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  Développeuse / Sécurité / IoT
+Passionnée par la cybersécurité, l'IoT et l'intelligence artificielle.
 
-Here are some ideas to get you started:
+##  Technologies
+- **Langages** : Python, JavaScript, HTML/CSS
+- **IoT** : ESP32, Firebase, capteurs
+- **Sécurité** : Cryptage, monitoring, SOC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Projets en vedette
+-  [Secure encrypted secrets management platform](lien)
+-  [IoT smart agriculture system](lien)
+-  [Lightweight Security Operations Center](lien)
+
+##  Me contacter
+- LinkedIn :www.linkedin.com/in/bel-amna-7b634530b
+
+
+- Email : emnabelhou@gmail.com
